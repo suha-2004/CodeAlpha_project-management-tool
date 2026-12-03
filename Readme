@@ -2,7 +2,6 @@
 
 A full-stack web application designed to help users **create projects, organize tasks, track progress, and manage project activities** through a centralized dashboard.
 
-🌐 **Live Demo:** https://project-management-frontend-jhvh.onrender.com/
 
 ---
 
@@ -363,16 +362,6 @@ Testing can include:
 * Task updates
 * Task deletion
 * Protected API requests
-
----
-
-# 🌐 Live Application
-
-The deployed project is available here:
-
-## 🚀 https://project-management-frontend-jhvh.onrender.com/
-
-Open the link to access the deployed frontend application.
 
 ---
 
